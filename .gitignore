@@ -1,0 +1,17 @@
+# Backend
+backend/target/
+backend/uploads/
+backend/.idea/
+backend/*.iml
+
+# Frontend
+frontend/demo/node_modules/
+frontend/demo/dist/
+frontend/demo/.env.local
+
+# General
+.DS_Store
+*.log
+.env
+.idea/
+*.iml
