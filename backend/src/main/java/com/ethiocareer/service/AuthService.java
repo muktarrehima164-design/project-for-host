@@ -1,7 +1,7 @@
 package com.ethiocareer.service;
 import com.ethiocareer.dto.*;
 import com.ethiocareer.entity.*;
-import com.ethiocareer.exception.BadRequestException;
+import com.ethiocareer.controller.BadRequestException;
 import com.ethiocareer.repository.*;
 import com.ethiocareer.security.JwtTokenProvider;
 import org.springframework.beans.factory.annotation.Autowired;

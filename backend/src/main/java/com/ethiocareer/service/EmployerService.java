@@ -1,7 +1,7 @@
 package com.ethiocareer.service;
 import com.ethiocareer.dto.CompanyProfileRequest;
 import com.ethiocareer.entity.*;
-import com.ethiocareer.exception.ResourceNotFoundException;
+import com.ethiocareer.controller.ResourceNotFoundException;
 import com.ethiocareer.repository.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

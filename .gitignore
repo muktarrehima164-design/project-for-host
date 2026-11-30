@@ -1,17 +1,25 @@
-# Backend
-backend/target/
-backend/uploads/
-backend/.idea/
-backend/*.iml
+# Build output
+target/
 
-# Frontend
-frontend/demo/node_modules/
-frontend/demo/dist/
-frontend/demo/.env.local
-
-# General
-.DS_Store
+# Uploaded files and logs (never commit these)
+uploads/
 *.log
-.env
+startup-error.txt
+
+# IDE files
+.vscode/
 .idea/
 *.iml
+.classpath
+.project
+.settings/
+nbproject/
+
+# Secrets / local config
+.env
+*.env
+application-local.properties
+
+# OS files
+.DS_Store
+Thumbs.db

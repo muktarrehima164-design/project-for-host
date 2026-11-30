@@ -4,7 +4,7 @@ import com.ethiocareer.dto.CompanyProfileRequest;
 import com.ethiocareer.entity.EmployerProfile;
 import com.ethiocareer.entity.Role;
 import com.ethiocareer.entity.User;
-import com.ethiocareer.exception.ResourceNotFoundException;
+import com.ethiocareer.controller.ResourceNotFoundException;
 import com.ethiocareer.repository.EmployerProfileRepository;
 import com.ethiocareer.repository.UserRepository;
 import org.junit.Before;

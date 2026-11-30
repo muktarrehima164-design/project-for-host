@@ -1,13 +1,13 @@
 package com.ethiocareer.service;
 
-import com.ethiocareer.exception.ResourceNotFoundException;
+import com.ethiocareer.controller.ResourceNotFoundException;
 import java.util.Collections;
 import com.ethiocareer.dto.ApplicationRequest;
 import com.ethiocareer.dto.ApplicationResponse;
 import com.ethiocareer.dto.StatusUpdateRequest;
 import com.ethiocareer.entity.*;
-import com.ethiocareer.exception.BadRequestException;
-import com.ethiocareer.exception.UnauthorizedException;
+import com.ethiocareer.controller.BadRequestException;
+import com.ethiocareer.controller.UnauthorizedException;
 import com.ethiocareer.repository.*;
 import org.junit.Before;
 import org.junit.Test;

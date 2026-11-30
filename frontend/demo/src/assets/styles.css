@@ -1,0 +1,4 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #1f2937; }
+.app { max-width: 960px; margin: 4rem auto; padding: 0 1.5rem; }
+h1 { color: #14532d; }

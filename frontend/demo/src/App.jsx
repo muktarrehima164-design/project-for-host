@@ -1,10 +1,10 @@
-function App() {
-  return (
-    <div>
-      <h1>EthioCareer</h1>
-      <p>Frontend scaffold ready. Connect to the Spring Boot backend at /api.</p>
-    </div>
-  )
-}
+import "./assets/styles.css";
 
-export default App
+export default function App() {
+  return (
+    <main className="app">
+      <h1>EthioCareer</h1>
+      <p>Connecting Ethiopian talent with career opportunities.</p>
+    </main>
+  );
+}

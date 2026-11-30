@@ -1,0 +1,10 @@
+target/
+uploads/
+.git/
+.github/
+.vscode/
+.idea/
+*.log
+*.md
+run.log
+startup-error.txt

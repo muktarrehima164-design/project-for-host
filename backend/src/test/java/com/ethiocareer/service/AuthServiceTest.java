@@ -5,7 +5,7 @@ import com.ethiocareer.dto.LoginRequest;
 import com.ethiocareer.dto.RegisterRequest;
 import com.ethiocareer.entity.Role;
 import com.ethiocareer.entity.User;
-import com.ethiocareer.exception.BadRequestException;
+import com.ethiocareer.controller.BadRequestException;
 import com.ethiocareer.repository.EmployerProfileRepository;
 import com.ethiocareer.repository.JobSeekerProfileRepository;
 import com.ethiocareer.repository.UserRepository;

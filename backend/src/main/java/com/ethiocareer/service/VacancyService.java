@@ -1,7 +1,7 @@
 package com.ethiocareer.service;
 import com.ethiocareer.dto.*;
 import com.ethiocareer.entity.*;
-import com.ethiocareer.exception.*;
+import com.ethiocareer.controller.*;
 import com.ethiocareer.repository.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
